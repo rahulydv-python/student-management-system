@@ -5,9 +5,13 @@ def create_app():
     app = Flask(__name__)
     app.config.from_object(Config)
 
-    # Register Authentication Blueprint
+    # Authentication Blueprint
     from app.auth.routes import auth
     app.register_blueprint(auth)
+
+    # Admin Blueprint
+    from app.admin.routes import admin
+    app.register_blueprint(admin)
 
     @app.route('/')
     def home():
