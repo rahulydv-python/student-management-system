@@ -1,23 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Admin Dashboard</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-    <h1>Student Management System</h1>
+{% block title %}
+Admin Dashboard
+{% endblock %}
 
-    <h2>Admin Dashboard</h2>
+{% block content %}
 
-    <p>Welcome to the Admin Dashboard!</p>
+<h1>Welcome to Admin Dashboard</h1>
 
-    <div>
-        <h3>Total Students: 0</h3>
-        <h3>Total Courses: 0</h3>
-    </div>
+<div>
+    <h3>Total Students: 0</h3>
+    <h3>Total Courses: 0</h3>
+</div>
 
-    <a href="/students">View Students</a>
+<a href="/students">View Students</a>
 
-</body>
-</html>
+{% endblock %}
