@@ -9,3 +9,7 @@ def login():
 @auth.route('/logout')
 def logout():
     return "Logout Page"
+
+@auth.route('/register')
+def register():
+    return "Registration Page"
